@@ -1,18 +1,8 @@
 {
   "solution": {
     "ember-vitest": {
-      "impact": "patch",
-      "oldVersion": "0.3.2",
-      "newVersion": "0.3.3",
-      "tagName": "latest",
-      "constraints": [
-        {
-          "impact": "patch",
-          "reason": "Appears in changelog section :bug: Bug Fix"
-        }
-      ],
-      "pkgJSONPath": "./package.json"
+      "oldVersion": "0.3.3"
     }
   },
-  "description": "## Release (2025-12-10)\n\n* ember-vitest 0.3.3 (patch)\n\n#### :bug: Bug Fix\n* `ember-vitest`\n  * [#24](https://github.com/NullVoxPopuli/ember-vitest/pull/24) Remove ignoreScripts setting from pnpm workspace ([@NullVoxPopuli](https://github.com/NullVoxPopuli))\n\n#### Committers: 1\n- [@NullVoxPopuli](https://github.com/NullVoxPopuli)\n"
+  "description": "\n\n\n\n"
 }

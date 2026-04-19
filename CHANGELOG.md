@@ -1,5 +1,10 @@
 # Changelog
 
+
+
+
+
+
 ## Release (2025-12-10)
 
 * ember-vitest 0.3.3 (patch)
